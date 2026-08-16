@@ -1,0 +1,9 @@
+langchain-docling~=2.0.0
+langchain-groq
+langchain-core
+langchain
+langchain-ollama
+langchain-mcp-adapters
+langchain-core
+langchain-community
+pypdf

@@ -1,0 +1,11 @@
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+
+resumes/
+resume_cache.json
+Resume_Details.csv
+
+.env
+.env.*
